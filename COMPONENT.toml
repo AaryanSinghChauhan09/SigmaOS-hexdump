@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-hexdump"
+tier = 2
+stability = "beta"
+language = "rust"
+description = "hexdump(1)-compatible file display tool (-b/-c/-C/-d/-o/-x presets, -e/-f BSD format specs)"
+upstream = []
+
+[contract]
+provides = ["hexdump", "sigmaos-hexdump"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test; byte-identical differential vs reference hexdump across presets, -e/-f formats, -n/-s/-v"
+next_milestone = "%a floating-point formats, -L color specifier edge cases, hd(1) alias behavior"

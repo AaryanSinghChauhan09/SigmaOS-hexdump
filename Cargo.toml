@@ -1,0 +1,36 @@
+[package]
+name = "sigmaos_hexdump"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["SigmaOS Contributors"]
+description = "SigmaOS component: SigmaOS-hexdump"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-hexdump"
+license = "GPL-3.0-or-later"
+keywords = ["sigmaos", "os", "systems"]
+categories = ["os"]
+publish = false
+
+[lib]
+name = "sigmaos_hexdump_lib"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
+[dependencies]
+thiserror = "1.0"
+log = "0.4"
+
+[dev-dependencies]
+pretty_assertions = "1.4"
+
+[features]
+default = []
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+
+[[bin]]
+name = "hexdump"
+path = "src/main.rs"
