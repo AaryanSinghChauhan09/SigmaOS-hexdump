@@ -1217,6 +1217,12 @@ fn c_float(conv: char, prec: usize, v: f64, hash: bool, plus: bool, space_f: boo
         } else {
             "inf"
         };
+        if !body.starts_with('-') {
+            let sg = sign_of(false);
+            if !sg.is_empty() {
+                return format!("{}{}", sg, body);
+            }
+        }
         return body.to_string();
     }
     let mut s = match conv {
