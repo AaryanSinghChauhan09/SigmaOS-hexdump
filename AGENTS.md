@@ -32,3 +32,7 @@ cargo fmt --check
 - Differential contract: output must stay byte-identical to the
   reference `hexdump` for the supported option surface; extend the
   `tests/` fixtures (captured from the reference) when adding specs.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-hexdump-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
