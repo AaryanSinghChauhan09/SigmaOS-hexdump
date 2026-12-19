@@ -1,6 +1,6 @@
 ---
 name: sigmaos-hexdump-maintenance
-description: Maintain SigmaOS-hexdump (system): hexdump(1)-compatible file display tool (-b/-c/-C/-d/-o/-x presets, -e/-f BSD format specs)
+description: "Maintain SigmaOS-hexdump (system): hexdump(1)-compatible file display tool (-b/-c/-C/-d/-o/-x presets, -e/-f BSD format specs)"
 ---
 
 # SigmaOS-hexdump Maintenance & Parity Skill
