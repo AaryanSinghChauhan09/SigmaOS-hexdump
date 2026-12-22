@@ -6,7 +6,7 @@ hexdump(1)-compatible file display tool (-b/-c/-C/-d/-o/-x presets, -e/-f BSD fo
 
 SigmaOS-hexdump is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `hexdump` `sigmaos-hexdump`
+**Provides:** `hexdump`, `sigmaos-hexdump`
 
 **Depends on:** (none)
 
