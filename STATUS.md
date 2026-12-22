@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  hexdump  sigmaos-hexdump
+- Provides:  `hexdump`, `sigmaos-hexdump`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
