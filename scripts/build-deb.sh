@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: hexdump(1)-compatible file display tool
- hexdump(1)-compatible file display tool
+ SigmaOS component: hexdump(1)-compatible file display tool
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
