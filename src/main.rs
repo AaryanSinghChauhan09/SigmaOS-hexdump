@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 // SPDX-License-Identifier: GPL-3.0-or-later
 //! hexdump — display file contents in hex/decimal/octal/ascii
 //! (util-linux hexdump-compatible CLI).
