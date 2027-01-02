@@ -1,6 +1,7 @@
 ## SigmaOS-hexdump
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-hexdump — Development Plan
 - [hexdump_Wiki](hexdump_Wiki.md) — SigmaOS-hexdump Component Wiki
 
 ## Fleet
